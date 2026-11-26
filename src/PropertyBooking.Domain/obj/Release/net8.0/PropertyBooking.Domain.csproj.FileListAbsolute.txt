@@ -1,0 +1,11 @@
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\bin\Release\net8.0\PropertyBooking.Domain.deps.json
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\bin\Release\net8.0\PropertyBooking.Domain.dll
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\bin\Release\net8.0\PropertyBooking.Domain.pdb
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\obj\Release\net8.0\PropertyBooking.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\obj\Release\net8.0\PropertyBooking.Domain.AssemblyInfoInputs.cache
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\obj\Release\net8.0\PropertyBooking.Domain.AssemblyInfo.cs
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\obj\Release\net8.0\PropertyBooking.Domain.csproj.CoreCompileInputs.cache
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\obj\Release\net8.0\PropertyBooking.Domain.dll
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\obj\Release\net8.0\refint\PropertyBooking.Domain.dll
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\obj\Release\net8.0\PropertyBooking.Domain.pdb
+D:\Mahendra\Antigravity\PropertyShowingBookingAPI\src\PropertyBooking.Domain\obj\Release\net8.0\ref\PropertyBooking.Domain.dll

@@ -1,0 +1,6 @@
+{
+  "PropertyBooking.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Mahendra\\Antigravity\\PropertyShowingBookingAPI\\src\\PropertyBooking.API",
+  "PropertyBooking.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Mahendra\\Antigravity\\PropertyShowingBookingAPI\\src\\PropertyBooking.Application",
+  "PropertyBooking.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Mahendra\\Antigravity\\PropertyShowingBookingAPI\\src\\PropertyBooking.Domain",
+  "PropertyBooking.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Mahendra\\Antigravity\\PropertyShowingBookingAPI\\src\\PropertyBooking.Infrastructure"
+}

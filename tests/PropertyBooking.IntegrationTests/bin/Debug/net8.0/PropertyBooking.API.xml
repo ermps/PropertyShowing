@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PropertyBooking.API</name>
+    </assembly>
+    <members>
+        <member name="M:PropertyBooking.API.Controllers.BookingsController.TransitionBooking(System.Guid,PropertyBooking.Application.DTOs.TransitionBookingRequest,System.Threading.CancellationToken)">
+            <summary>
+            Transitions a booking's status (Confirmed -> Cancelled, Attended, or NoShow).
+            </summary>
+            <remarks>
+            Enforces actor authorization (owner vs renter), timing rules (before or after slot start), and final-state immutability.
+            </remarks>
+        </member>
+        <member name="M:PropertyBooking.API.Controllers.BookingsController.GetBookingHistory(System.Guid,System.Threading.CancellationToken)">
+            <summary>
+            Retrieves the complete status transition history for a booking.
+            </summary>
+        </member>
+        <member name="M:PropertyBooking.API.Controllers.SlotsController.CreateSlot(PropertyBooking.Application.DTOs.CreateSlotRequest,System.Threading.CancellationToken)">
+            <summary>
+            Creates a new property showing slot.
+            </summary>
+            <remarks>
+            Creates a future showing slot for a property with duration between 15 and 120 minutes and capacity between 1 and 20 seats.
+            </remarks>
+        </member>
+        <member name="M:PropertyBooking.API.Controllers.SlotsController.GetSlots(System.Nullable{System.Guid},System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Retrieves filtered and paginated property showing slots sorted by start time ascending.
+            </summary>
+        </member>
+        <member name="M:PropertyBooking.API.Controllers.SlotsController.CreateBooking(System.Guid,PropertyBooking.Application.DTOs.CreateBookingRequest,System.Threading.CancellationToken)">
+            <summary>
+            Books seats in an available showing slot for a renter.
+            </summary>
+            <remarks>
+            Reserves 1 to 6 seats in the specified slot. Prevents duplicate active bookings by the same renter and prevents overbooking under concurrency.
+            </remarks>
+        </member>
+        <member name="T:PropertyBooking.API.Middleware.ExceptionHandlingMiddleware">
+            <summary>
+            Centralized exception handler converting domain, validation, and infrastructure exceptions into ProblemDetails.
+            </summary>
+        </member>
+        <member name="T:PropertyBooking.API.Swagger.ExampleSchemaFilter">
+            <summary>
+            Populates realistic example payloads for request DTOs in Swagger / OpenAPI documentation.
+            </summary>
+        </member>
+    </members>
+</doc>
